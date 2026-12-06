@@ -155,9 +155,6 @@ Sql_DWH_Project/
 
 5. Execute the scripts according to the documented implementation workflow.
 
-## 📸 Project Screenshots
-
-Screenshots of the Data Warehouse architecture, data model, and SQL implementation can be added here.
 
 ## 👨‍💻 Author
 
